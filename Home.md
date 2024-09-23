@@ -15,7 +15,7 @@ Draft of the content for the workshop
 - In simple terms, GraphQL is a tool for talking to a server in a way that gives you more control over what data you get back, making your life easier by avoiding wasteful or unnecessary information.
 ***
 * Why it was developed
-* GraphQL was developed by Facebook in 2012 to address several limitations and challenges they encountered with REST APIs, particularly as their mobile app became more complex. Here are the key reasons:
+- GraphQL was developed by Facebook in 2012 to address several limitations and challenges they encountered with REST APIs, particularly as their mobile app became more complex. Here are the key reasons:
 1. Reducing Over-fetching and Under-fetching of Data
 * Over-fetching: REST APIs often return more data than the client needs. For example, when requesting a user’s data, the response might include the full profile, posts, and other unnecessary information.
 * Under-fetching: REST APIs sometimes require multiple requests to get all the needed data. For instance, you might have to fetch a list of users from one endpoint and then make additional requests for each user’s detailed profile.
